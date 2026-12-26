@@ -1,0 +1,25 @@
+schema_version: "0.4"
+title: "Counterexample to Kourovka Notebook Problem 20.76 (Pyber's Abelian Subgroup Order Conjecture)"
+description: >
+  Lean 4 formalization by Gemini Neon of K. Muliarchyk's (2026) disproof of L. Pyber's
+  Kourovka Notebook Problem 20.76 (Kourovka.«20.76».kourovka_20_76 from
+  google-deepmind/formal-conjectures): there exists a finite 2-group G of order 2^145
+  such that every abelian normal subgroup of G has order at most 2^42, while G contains
+  an elementary abelian subgroup of order 2^85 > 2^(2*42).
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Kourovka/20_76.lean"
+  theorems:
+    - "Kourovka.«20.76».kourovka_20_76"
+references:
+  - "K. Muliarchyk, Abelian subgroups of finite 2-groups: counterexamples to Problems 20.75 and 20.76, September 2026 (Proposition 6.1)."
+  - "E. I. Khukhro and V. D. Mazurov (eds.), Unsolved Problems in Group Theory. The Kourovka Notebook, 21st ed., 2026, Problem 20.76 (L. Pyber)."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
