@@ -4,5 +4,10 @@
   "theorem_names": [
     "Kourovka.«20.76».kourovka_20_76"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
